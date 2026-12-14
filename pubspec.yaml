@@ -1,0 +1,36 @@
+name: daawaa_she_abdulkariim
+description: Offline Islamic audio library dedicated to Sheikh Abdulkarim.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  cupertino_ui: ^1.1.8
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.3
+  just_audio: ^0.10.6
+  just_audio_background: ^0.0.1-beta.17
+  material_ui: any
+  path_provider: ^2.1.6
+  url_launcher: ^6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/audio/
+    - assets/images/crescent_star.png
+    - assets/images/developer_photo.png
+    - assets/images/sheikh_abdulkariim.jpg
+    - assets/images/sheikh_abdulkariim.webp

@@ -1,0 +1,291 @@
+{
+  "@@locale": "en",
+  "homeGreeting": "Assalamu Alaikum",
+  "homeHeadline": "Listen, reflect, and revisit.",
+  "homeFeatureTitle": "A library for meaningful listening",
+  "homeDescription": "Explore the recordings currently available in your offline library.",
+  "homeFooterTitle": "Made for reflection",
+  "homeFooterDescription": "A dedicated space for the audio teachings of Sheikh Abdulkarim.",
+  "homeMotivation": "Take a moment to listen to beneficial Islamic teachings.",
+  "openAudioLibrary": "Open audio library",
+  "speakerSemanticLabel": "Sheikh Abdulkarim speaking",
+  "navHome": "Home",
+  "navLibrary": "Library",
+  "navFavorites": "Favorites",
+  "navHistory": "History",
+  "navSettings": "Settings",
+  "groups": "Groups",
+  "unclassifiedRecordings": "Unclassified recordings",
+  "noVerifiedGroupMetadata": "No verified group metadata is available.",
+  "recordingsOrderedByFilename": "{count} recordings, ordered by filename.",
+  "@recordingsOrderedByFilename": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allRecordings": "All recordings",
+  "searchRecordings": "Search recordings",
+  "noRecordingsFound": "No recordings match your search.",
+  "recordingTitle": "Recording {number}",
+  "@recordingTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineRecording": "Offline recording",
+  "nowPlaying": "Now playing",
+  "back": "Back",
+  "addRecordingToFavorites": "Add {title} to favorites",
+  "@addRecordingToFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeRecordingFromFavorites": "Remove {title} from favorites",
+  "@removeRecordingFromFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playRecording": "Play {title}",
+  "@playRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pauseRecording": "Pause {title}",
+  "@pauseRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dismissError": "Dismiss error",
+  "couldNotPlayAudio": "Could not play audio: {error}",
+  "@couldNotPlayAudio": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playbackSpeed": "Playback speed",
+  "speedLabel": "{speed}x",
+  "@speedLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepTimer": "Sleep timer",
+  "sleepTimerRemaining": "Sleep {time}",
+  "@sleepTimerRemaining": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "minutes": "{count} minutes",
+  "@minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "turnOffTimer": "Turn off timer",
+  "backwardSeconds": "Backward {seconds} seconds",
+  "@backwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "forwardSeconds": "Forward {seconds} seconds",
+  "@forwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "previousTrack": "Previous track",
+  "nextTrack": "Next track",
+  "repeatOff": "Repeat off",
+  "repeatAll": "Repeat all",
+  "repeatOne": "Repeat one",
+  "shuffleOn": "Shuffle on",
+  "shuffleOff": "Shuffle off",
+  "favorites": "Favorites",
+  "savedRecordings": "{count} saved recordings",
+  "@savedRecordings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavoritesYet": "No favorites yet",
+  "saveRecordingsToFavorites": "Save recordings with the heart button in your library.",
+  "retry": "Retry",
+  "historyTitle": "Listening history",
+  "lastPlayed": "Last played",
+  "positionLabel": "Position {position}",
+  "@positionLabel": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "continueListening": "Continue listening",
+  "continueRecording": "Continue {title}",
+  "@continueRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "recentlyPlayed": "Recently played",
+  "clear": "Clear",
+  "clearHistoryTitle": "Clear listening history?",
+  "clearHistoryMessage": "Playback will pause and saved listening positions will be removed.",
+  "cancel": "Cancel",
+  "clearHistoryAction": "Clear history",
+  "noListeningHistory": "No listening history yet",
+  "historyEmptyDetail": "Recordings you play will appear here.",
+  "positionAndDuration": "{position} of {duration}",
+  "@positionAndDuration": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "settings": "Settings",
+  "language": "Language",
+  "chooseLanguage": "Choose the language used in the app.",
+  "settingsLanguageDescription": "Choose your preferred language",
+  "settingsVersion": "Version {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "versionUnavailable": "Version unavailable",
+  "developer": "Developer",
+  "developerSubtitle": "Developer information",
+  "developerPageTitle": "Developer Information",
+  "developerInformationEmpty": "Developer information has not been provided.",
+  "couldNotOpenLink": "Could not open this link. Check that a suitable app is installed.",
+  "about": "About",
+  "aboutSubtitle": "About this application",
+  "aboutPageTitle": "About Application",
+  "aboutApplicationDescription": "This application is an offline audio library for Sheikh Abdulkarim's teachings. The recordings are stored on your device so you can listen without an internet connection.",
+  "otherApps": "Other Apps",
+  "otherAppsSubtitle": "Explore other applications",
+  "otherAppsPageTitle": "Other Applications",
+  "otherAppsEmpty": "No other applications are available yet.",
+  "exit": "Exit",
+  "exitSubtitle": "Close the application",
+  "exitConfirmationTitle": "Exit the application?",
+  "exitConfirmationMessage": "The app will close. Your recordings and saved data will not be deleted.",
+  "exitAction": "Exit",
+  "languageEnglish": "English",
+  "languageOromo": "Afaan Oromoo",
+  "languageAmharic": "አማርኛ",
+  "couldNotLoadFavorites": "Could not load favorites: {error}",
+  "@couldNotLoadFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidFavoritesData": "Favorites contain a recording that is not in this library.",
+  "couldNotSaveFavorites": "Could not save favorites: {error}",
+  "@couldNotSaveFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadHistory": "Could not load listening history: {error}",
+  "@couldNotLoadHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidHistoryData": "Listening history contains a recording that is not in this library.",
+  "couldNotSaveHistory": "Could not save listening history: {error}",
+  "@couldNotSaveHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveProgress": "Could not save playback progress: {error}",
+  "@couldNotSaveProgress": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotClearHistory": "Could not clear listening history: {error}",
+  "@couldNotClearHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadLanguage": "Could not load saved language: {error}",
+  "@couldNotLoadLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unsupportedLanguage": "Saved language is not supported: {language}",
+  "@unsupportedLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveLanguage": "Could not save language preference: {error}",
+  "@couldNotSaveLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}

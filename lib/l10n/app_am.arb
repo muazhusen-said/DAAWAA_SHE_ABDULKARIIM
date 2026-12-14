@@ -1,0 +1,291 @@
+{
+  "@@locale": "am",
+  "homeGreeting": "Assalamu Alaikum",
+  "homeHeadline": "ያዳምጡ፣ ያስቡ፣ እንደገና ይመለሱ።",
+  "homeFeatureTitle": "ትርጉም ላለው ማዳመጥ የተዘጋጀ ማህደር",
+  "homeDescription": "በኢንተርኔት ሳይጠቀሙ በሚገኘው የድምፅ ማህደርዎ ውስጥ ያሉትን ቅጂዎች ያስሱ።",
+  "homeFooterTitle": "ለማሰላሰል የተዘጋጀ",
+  "homeFooterDescription": "የሼክ አብዱልከሪም የድምፅ ትምህርቶች ልዩ ቦታ።",
+  "homeMotivation": "ጠቃሚ የእስልምና ትምህርቶችን ለማዳመጥ ጊዜ ይመድቡ።",
+  "openAudioLibrary": "የድምፅ ማህደርን ክፈት",
+  "speakerSemanticLabel": "ሼክ አብዱልከሪም ሲናገሩ",
+  "navHome": "መነሻ",
+  "navLibrary": "የድምፅ ማህደር",
+  "navFavorites": "ተወዳጆች",
+  "navHistory": "የማዳመጥ ታሪክ",
+  "navSettings": "ቅንብሮች",
+  "groups": "ቡድኖች",
+  "unclassifiedRecordings": "ያልተመደቡ ቅጂዎች",
+  "noVerifiedGroupMetadata": "የተረጋገጠ የቡድን መረጃ የለም።",
+  "recordingsOrderedByFilename": "{count} ቅጂዎች በፋይል ስም ቅደም ተከተል ተደርድረዋል።",
+  "@recordingsOrderedByFilename": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allRecordings": "ሁሉም ቅጂዎች",
+  "searchRecordings": "ቅጂዎችን ፈልግ",
+  "noRecordingsFound": "ከፍለጋዎ ጋር የሚዛመድ ቅጂ አልተገኘም።",
+  "recordingTitle": "ቅጂ {number}",
+  "@recordingTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineRecording": "ከመስመር ውጭ ቅጂ",
+  "nowPlaying": "አሁን በመጫወት ላይ",
+  "back": "ተመለስ",
+  "addRecordingToFavorites": "{title}ን ወደ ተወዳጆች ጨምር",
+  "@addRecordingToFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeRecordingFromFavorites": "{title}ን ከተወዳጆች አስወግድ",
+  "@removeRecordingFromFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playRecording": "{title}ን አጫውት",
+  "@playRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pauseRecording": "{title}ን አቁም",
+  "@pauseRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dismissError": "ስህተቱን ዝጋ",
+  "couldNotPlayAudio": "ድምፁን ማጫወት አልተቻለም: {error}",
+  "@couldNotPlayAudio": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playbackSpeed": "የማጫወቻ ፍጥነት",
+  "speedLabel": "{speed}x",
+  "@speedLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepTimer": "የእንቅልፍ ሰዓት",
+  "sleepTimerRemaining": "እንቅልፍ {time}",
+  "@sleepTimerRemaining": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "minutes": "{count} ደቂቃ",
+  "@minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "turnOffTimer": "ሰዓቱን አጥፋ",
+  "backwardSeconds": "{seconds} ሰከንድ ወደ ኋላ",
+  "@backwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "forwardSeconds": "{seconds} ሰከንድ ወደ ፊት",
+  "@forwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "previousTrack": "ቀዳሚ ቅጂ",
+  "nextTrack": "ቀጣይ ቅጂ",
+  "repeatOff": "ድግግሞሽ ጠፍቷል",
+  "repeatAll": "ሁሉንም ድገም",
+  "repeatOne": "አንዱን ድገም",
+  "shuffleOn": "በተቀላቀለ ቅደም ተከተል እየተጫወተ ነው",
+  "shuffleOff": "በቅደም ተከተል እየተጫወተ ነው",
+  "favorites": "ተወዳጆች",
+  "savedRecordings": "{count} የተቀመጡ ቅጂዎች",
+  "@savedRecordings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavoritesYet": "እስካሁን ተወዳጅ ቅጂ የለም",
+  "saveRecordingsToFavorites": "በማህደርዎ ውስጥ ያለውን የልብ ምልክት በመጫን ቅጂዎችን ያስቀምጡ።",
+  "retry": "እንደገና ሞክር",
+  "historyTitle": "የማዳመጥ ታሪክ",
+  "lastPlayed": "መጨረሻ የተጫወተው",
+  "positionLabel": "ቦታ {position}",
+  "@positionLabel": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "continueListening": "ማዳመጥ ቀጥል",
+  "continueRecording": "{title}ን ቀጥል",
+  "@continueRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "recentlyPlayed": "በቅርቡ የተጫወቱ",
+  "clear": "አጽዳ",
+  "clearHistoryTitle": "የማዳመጥ ታሪክን ያጽዱ?",
+  "clearHistoryMessage": "ማጫወት ይቆማል፤ የተቀመጡ የማዳመጥ ቦታዎችም ይወገዳሉ።",
+  "cancel": "ሰርዝ",
+  "clearHistoryAction": "ታሪክን አጽዳ",
+  "noListeningHistory": "እስካሁን የማዳመጥ ታሪክ የለም",
+  "historyEmptyDetail": "የሚያጫውቷቸው ቅጂዎች እዚህ ይታያሉ።",
+  "positionAndDuration": "{position} / {duration}",
+  "@positionAndDuration": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "settings": "ቅንብሮች",
+  "language": "ቋንቋ",
+  "chooseLanguage": "በመተግበሪያው ውስጥ የሚጠቀሙበትን ቋንቋ ይምረጡ።",
+  "settingsLanguageDescription": "የሚመርጡትን ቋንቋ ይምረጡ",
+  "settingsVersion": "ስሪት {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "versionUnavailable": "ስሪቱ አልተገኘም",
+  "developer": "አዘጋጅ",
+  "developerSubtitle": "የአዘጋጅ መረጃ",
+  "developerPageTitle": "የአዘጋጅ መረጃ",
+  "developerInformationEmpty": "የአዘጋጅ መረጃ አልተሰጠም።",
+  "couldNotOpenLink": "ይህን አገናኝ መክፈት አልተቻለም። የሚከፍተው መተግበሪያ መኖሩን ያረጋግጡ።",
+  "about": "ስለ",
+  "aboutSubtitle": "ስለዚህ መተግበሪያ",
+  "aboutPageTitle": "ስለ መተግበሪያው",
+  "aboutApplicationDescription": "ይህ መተግበሪያ የሼክ አብዱልከሪም ትምህርቶችን ከኢንተርኔት ውጭ ለማዳመጥ የተዘጋጀ የድምፅ ማህደር ነው። ቅጂዎቹ በመሣሪያዎ ላይ ይቀመጣሉ።",
+  "otherApps": "ሌሎች መተግበሪያዎች",
+  "otherAppsSubtitle": "ሌሎች መተግበሪያዎችን ያስሱ",
+  "otherAppsPageTitle": "ሌሎች መተግበሪያዎች",
+  "otherAppsEmpty": "እስካሁን ሌላ መተግበሪያ የለም።",
+  "exit": "ውጣ",
+  "exitSubtitle": "መተግበሪያውን ዝጋ",
+  "exitConfirmationTitle": "ከመተግበሪያው መውጣት?",
+  "exitConfirmationMessage": "መተግበሪያው ይዘጋል። ቅጂዎችዎ እና የተቀመጠው መረጃ አይሰረዙም።",
+  "exitAction": "ውጣ",
+  "languageEnglish": "English",
+  "languageOromo": "Afaan Oromoo",
+  "languageAmharic": "አማርኛ",
+  "couldNotLoadFavorites": "ተወዳጆችን መጫን አልተቻለም: {error}",
+  "@couldNotLoadFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidFavoritesData": "ተወዳጆች በዚህ ማህደር ውስጥ የሌለ ቅጂ ይዘዋል።",
+  "couldNotSaveFavorites": "ተወዳጆችን ማስቀመጥ አልተቻለም: {error}",
+  "@couldNotSaveFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadHistory": "የማዳመጥ ታሪክን መጫን አልተቻለም: {error}",
+  "@couldNotLoadHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidHistoryData": "ታሪኩ በዚህ ማህደር ውስጥ የሌለ ቅጂ ይዟል።",
+  "couldNotSaveHistory": "የማዳመጥ ታሪክን ማስቀመጥ አልተቻለም: {error}",
+  "@couldNotSaveHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveProgress": "የማጫወት ሂደትን ማስቀመጥ አልተቻለም: {error}",
+  "@couldNotSaveProgress": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotClearHistory": "የማዳመጥ ታሪክን ማጽዳት አልተቻለም: {error}",
+  "@couldNotClearHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadLanguage": "የተቀመጠውን ቋንቋ መጫን አልተቻለም: {error}",
+  "@couldNotLoadLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unsupportedLanguage": "የተቀመጠው ቋንቋ አይደገፍም: {language}",
+  "@unsupportedLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveLanguage": "የቋንቋ ምርጫን ማስቀመጥ አልተቻለም: {error}",
+  "@couldNotSaveLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}

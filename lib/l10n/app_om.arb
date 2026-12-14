@@ -1,0 +1,291 @@
+{
+  "@@locale": "om",
+  "homeGreeting": "Assalamu Alaikum",
+  "homeHeadline": "Dhaggeeffadhu, itti yaadi, irra deebi'i.",
+  "homeFeatureTitle": "Kuusaa dhaggeeffannaa hiika qabuuf",
+  "homeDescription": "Sagaleewwan amma kuusaa kee interneetii malee jiru keessa jiran ilaali.",
+  "homeFooterTitle": "Itti xiinxaluuf qophaa'e",
+  "homeFooterDescription": "Barsiisa sagalee Sheek Abdulkariimf bakka addaa.",
+  "homeMotivation": "Barsiisa Islaamaa faayidaa qabu dhaggeeffachuuf yeroo fudhadhu.",
+  "openAudioLibrary": "Kuusaa sagalee bani",
+  "speakerSemanticLabel": "Sheek Abdulkariim dubbachaa jiru",
+  "navHome": "Mana",
+  "navLibrary": "Kuusaa",
+  "navFavorites": "Filatamoo",
+  "navHistory": "Seenaa dhaggeeffannaa",
+  "navSettings": "Qindaa'ina",
+  "groups": "Gareewwan",
+  "unclassifiedRecordings": "Sagaleewwan ramaddii hin qabne",
+  "noVerifiedGroupMetadata": "Odeeffannoon garee mirkanaa'e hin jiru.",
+  "recordingsOrderedByFilename": "Sagaleewwan {count} maqaa faayilii irratti hundaa'uun tarreeffaman.",
+  "@recordingsOrderedByFilename": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allRecordings": "Sagaleewwan hunda",
+  "searchRecordings": "Sagaleewwan barbaadi",
+  "noRecordingsFound": "Barbaacha kee waliin sagaleen wal simu hin jiru.",
+  "recordingTitle": "Sagalee {number}",
+  "@recordingTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineRecording": "Sagalee interneetii malee",
+  "nowPlaying": "Amma taphachaa jira",
+  "back": "Duubatti",
+  "addRecordingToFavorites": "{title} filatamoo keessa kaa'i",
+  "@addRecordingToFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "removeRecordingFromFavorites": "{title} filatamoo keessaa haqi",
+  "@removeRecordingFromFavorites": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "playRecording": "{title} taphachiisi",
+  "@playRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pauseRecording": "{title} dhaabi",
+  "@pauseRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "dismissError": "Dogoggora cufi",
+  "couldNotPlayAudio": "Sagaleen taphachuu hin dandeenye: {error}",
+  "@couldNotPlayAudio": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "playbackSpeed": "Saffisa taphachuu",
+  "speedLabel": "{speed}x",
+  "@speedLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "sleepTimer": "Yeroo rafuu",
+  "sleepTimerRemaining": "Rafuu {time}",
+  "@sleepTimerRemaining": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "minutes": "Daqiiqaa {count}",
+  "@minutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "turnOffTimer": "Yeroo dhaabi",
+  "backwardSeconds": "Sekondii {seconds} duubatti",
+  "@backwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "forwardSeconds": "Sekondii {seconds} fuulduratti",
+  "@forwardSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "previousTrack": "Sagalee duraa",
+  "nextTrack": "Sagalee itti aanu",
+  "repeatOff": "Irra-deebiin cufame",
+  "repeatAll": "Hunda irra deebi'i",
+  "repeatOne": "Tokko irra deebi'i",
+  "shuffleOn": "Tartiiba makame baname",
+  "shuffleOff": "Tartiiba makame cufame",
+  "favorites": "Filatamoo",
+  "savedRecordings": "Sagaleewwan {count} kuufaman",
+  "@savedRecordings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noFavoritesYet": "Ammaaf wanti filatame hin jiru",
+  "saveRecordingsToFavorites": "Kuusaa keessatti onnee tuquun sagaleewwan filatamoo keessa kaa'i.",
+  "retry": "Irra deebi'i yaali",
+  "historyTitle": "Seenaa dhaggeeffannaa",
+  "lastPlayed": "Kan dhuma irratti taphatame",
+  "positionLabel": "Iddoo {position}",
+  "@positionLabel": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "continueListening": "Dhaggeeffachuu itti fufi",
+  "continueRecording": "{title} itti fufi",
+  "@continueRecording": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "recentlyPlayed": "Yeroo dhihoo keessatti taphatame",
+  "clear": "Haqi",
+  "clearHistoryTitle": "Seenaa dhaggeeffannaa haqtaa?",
+  "clearHistoryMessage": "Taphachuun ni dhaabata; iddoowwan dhaggeeffannaa kuufaman ni haqamu.",
+  "cancel": "Dhiisi",
+  "clearHistoryAction": "Seenaa haqi",
+  "noListeningHistory": "Seenaa dhaggeeffannaa hin jiru",
+  "historyEmptyDetail": "Sagaleewwan taphatte asitti mul'atu.",
+  "positionAndDuration": "{position} keessaa {duration}",
+  "@positionAndDuration": {
+    "placeholders": {
+      "position": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "settings": "Qindaa'ina",
+  "language": "Afaan",
+  "chooseLanguage": "Afaan appii keessatti fayyadamu filadhu.",
+  "settingsLanguageDescription": "Afaan jaallattu filadhu",
+  "settingsVersion": "Gosa {version}",
+  "@settingsVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "versionUnavailable": "Gosni hin jiru",
+  "developer": "Qopheessaa",
+  "developerSubtitle": "Odeeffannoo qopheessaa",
+  "developerPageTitle": "Odeeffannoo Qopheessaa",
+  "developerInformationEmpty": "Odeeffannoon qopheessaa hin kennamne.",
+  "couldNotOpenLink": "Liinkii kana banuun hin danda'amne. Appiin isa banu jiraachuu mirkaneessi.",
+  "about": "Waa'ee",
+  "aboutSubtitle": "Waa'ee appii kanaa",
+  "aboutPageTitle": "Waa'ee Appii",
+  "aboutApplicationDescription": "Appiin kun kuusaa sagalee barsiisa Sheek Abdulkariim interneetii malee dhaggeeffachuuf gargaaru dha. Sagaleewwan bilbila kee keessatti kuufamu; kanaaf interneetii malee dhaggeeffachuu dandeessa.",
+  "otherApps": "Appiiwwan Biroo",
+  "otherAppsSubtitle": "Appiiwwan biroo ilaali",
+  "otherAppsPageTitle": "Appiiwwan Biroo",
+  "otherAppsEmpty": "Ammaaf appiin biraa hin jiru.",
+  "exit": "Ba'i",
+  "exitSubtitle": "Appii cufi",
+  "exitConfirmationTitle": "Appii keessaa ba'uu?",
+  "exitConfirmationMessage": "Appiin ni cufama. Sagaleewwan kee fi odeeffannoon kuufame hin haqaman.",
+  "exitAction": "Ba'i",
+  "languageEnglish": "English",
+  "languageOromo": "Afaan Oromoo",
+  "languageAmharic": "አማርኛ",
+  "couldNotLoadFavorites": "Filatamoo fe'uu hin dandeenye: {error}",
+  "@couldNotLoadFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidFavoritesData": "Filatamtoota keessaa sagaleen tokko kuusaa kana keessa hin jiru.",
+  "couldNotSaveFavorites": "Filatamoo kuusuu hin dandeenye: {error}",
+  "@couldNotSaveFavorites": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadHistory": "Seenaa dhaggeeffannaa fe'uu hin dandeenye: {error}",
+  "@couldNotLoadHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidHistoryData": "Seenaa keessatti sagaleen kuusaa kana keessa hin jirre jira.",
+  "couldNotSaveHistory": "Seenaa dhaggeeffannaa kuusuu hin dandeenye: {error}",
+  "@couldNotSaveHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveProgress": "Adeemsa taphachuu kuusuu hin dandeenye: {error}",
+  "@couldNotSaveProgress": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotClearHistory": "Seenaa dhaggeeffannaa haquu hin dandeenye: {error}",
+  "@couldNotClearHistory": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotLoadLanguage": "Afaan kuufame fe'uu hin dandeenye: {error}",
+  "@couldNotLoadLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unsupportedLanguage": "Afaan kuufame hin deeggaramu: {language}",
+  "@unsupportedLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotSaveLanguage": "Filannoo afaanii kuusuu hin dandeenye: {error}",
+  "@couldNotSaveLanguage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}
